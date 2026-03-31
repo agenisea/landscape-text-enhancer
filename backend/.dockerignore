@@ -1,0 +1,6 @@
+tests/
+evals/
+data/*.db*
+logs/
+**/bin/
+**/obj/

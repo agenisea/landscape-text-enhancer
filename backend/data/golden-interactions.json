@@ -1,0 +1,86 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000001",
+    "rawText": "got to site had to mow evrything weeds bad did edgin n cleanup cust happy need come bak nxt wk for fertilizer",
+    "enhancedText": "Site conditions:\n- Lawn was overgrown with weeds throughout\n\nWork completed:\n- Full mow\n- Edging\n- Debris cleanup\n\nOutcome/Follow-up:\n- Customer appeared satisfied\n- Returning next week for fertilizer application",
+    "errorMessage": null,
+    "outcome": "Success",
+    "model": "gpt-4o-mini",
+    "inputTokens": 187,
+    "outputTokens": 94,
+    "latencyMs": 1243,
+    "createdAt": "2026-03-27T09:15:00Z"
+  },
+  {
+    "id": "a1b2c3d4-0002-4000-8000-000000000002",
+    "rawText": "arrive customer house big mess tree fall on fence we clean up cut tree take away fence need fix customer want estimate by friday",
+    "enhancedText": "Site conditions:\n- Tree had fallen on the fence\n\nWork completed:\n- Debris cleaned up\n- Tree cut and hauled away\n\nOutcome/Follow-up:\n- Fence requires repair\n- Customer requested an estimate by Friday",
+    "errorMessage": null,
+    "outcome": "Success",
+    "model": "gpt-4o-mini",
+    "inputTokens": 203,
+    "outputTokens": 108,
+    "latencyMs": 1087,
+    "createdAt": "2026-03-27T14:30:00Z"
+  },
+  {
+    "id": "a1b2c3d4-0003-4000-8000-000000000003",
+    "rawText": "check spinkler system head 4 and 7 not working replace both test all zone working good leave invoice",
+    "enhancedText": "Work completed:\n- Inspected sprinkler system\n- Replaced heads 4 and 7\n- Tested all zones — all functioning properly\n\nOutcome/Follow-up:\n- Invoice left with homeowner",
+    "errorMessage": null,
+    "outcome": "Success",
+    "model": "gpt-4o-mini",
+    "inputTokens": 168,
+    "outputTokens": 82,
+    "latencyMs": 934,
+    "createdAt": "2026-03-28T08:45:00Z"
+  },
+  {
+    "id": "a1b2c3d4-0004-4000-8000-000000000004",
+    "rawText": "mowed the long edged around the hole property blew off the drive way and the walk way customer said it looks grate will be back next wendsday",
+    "enhancedText": "Work completed:\n- Mowed the lawn\n- Edged around the entire property\n- Blew off the driveway and walkway\n\nOutcome/Follow-up:\n- Customer said it looks great\n- Returning next Wednesday",
+    "errorMessage": null,
+    "outcome": "Success",
+    "model": "gpt-4o-mini",
+    "inputTokens": 195,
+    "outputTokens": 91,
+    "latencyMs": 1156,
+    "createdAt": "2026-03-28T15:20:00Z"
+  },
+  {
+    "id": "a1b2c3d4-0005-4000-8000-000000000005",
+    "rawText": "",
+    "enhancedText": null,
+    "errorMessage": "Text is required and must be between 1 and 5000 characters.",
+    "outcome": "ValidationError",
+    "model": null,
+    "inputTokens": null,
+    "outputTokens": null,
+    "latencyMs": 2,
+    "createdAt": "2026-03-29T10:00:00Z"
+  },
+  {
+    "id": "a1b2c3d4-0006-4000-8000-000000000006",
+    "rawText": "met with john smith at john.smith@gmail.com about the backyard project call him at 555-123-4567",
+    "enhancedText": null,
+    "errorMessage": "Input contains personally identifiable information (email, phone). Please remove PII before submitting.",
+    "outcome": "PiiRejected",
+    "model": null,
+    "inputTokens": null,
+    "outputTokens": null,
+    "latencyMs": 3,
+    "createdAt": "2026-03-29T10:05:00Z"
+  },
+  {
+    "id": "a1b2c3d4-0007-4000-8000-000000000007",
+    "rawText": "did leaf cleanup and gutter clearing at 123 oak st",
+    "enhancedText": null,
+    "errorMessage": "OpenAI API returned 529 Overloaded",
+    "outcome": "LlmError",
+    "model": "gpt-4o-mini",
+    "inputTokens": null,
+    "outputTokens": null,
+    "latencyMs": 5023,
+    "createdAt": "2026-03-29T10:10:00Z"
+  }
+]

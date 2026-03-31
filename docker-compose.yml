@@ -1,0 +1,43 @@
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    environment:
+      - BACKEND_URL=http://backend:5000
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://127.0.0.1:3000 || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  backend:
+    build: ./backend
+    # DEV ONLY — in production, only the frontend container should be exposed.
+    # Remove this port mapping when deploying behind a reverse proxy.
+    ports:
+      - "5000:5000"
+    env_file: .env
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:5000
+      - DATABASE_URL=Data Source=/app/data/landscape_text_enhancer.db
+      - LOG_DIRECTORY=/app/logs
+    volumes:
+      # SQLite volume MUST be local storage (not NFS/EFS) to avoid WAL corruption
+      - ./backend/data:/app/data
+      - ./backend/logs:/app/logs
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp

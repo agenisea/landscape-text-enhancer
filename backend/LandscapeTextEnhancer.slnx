@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/evals/">
+    <Project Path="evals/LandscapeTextEnhancer.Evals/LandscapeTextEnhancer.Evals.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/LandscapeTextEnhancer.Api/LandscapeTextEnhancer.Api.csproj" />
+    <Project Path="src/LandscapeTextEnhancer.Core/LandscapeTextEnhancer.Core.csproj" />
+    <Project Path="src/LandscapeTextEnhancer.Infrastructure/LandscapeTextEnhancer.Infrastructure.csproj" />
+    <Project Path="src/LandscapeTextEnhancer.Service/LandscapeTextEnhancer.Service.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LandscapeTextEnhancer.Tests/LandscapeTextEnhancer.Tests.csproj" />
+  </Folder>
+</Solution>

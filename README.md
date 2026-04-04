@@ -29,7 +29,7 @@ curl -X POST http://localhost:5000/api/v1/enhancements \
   -d '{"text":"got to site had to mow evrything weeds bad did edgin n cleanup cust happy need come bak nxt wk for fertilizer"}'
 ```
 
-### Full stack (requires Node.js + pnpm)
+### Full stack (requires Node.js + pnpm — Next.js 16 frontend)
 
 ```bash
 ./dev.sh    # backend on :5000 + frontend on :5173
@@ -105,13 +105,13 @@ Every code path (success, validation error, PII rejection, LLM failure) logs an 
 ## Testing
 
 ```bash
-cd backend && dotnet test    # 68 tests, zero API calls
+cd backend && dotnet test    # 67 tests, zero API calls
 ```
 
 | Tier | Tests | LLM? | What |
 |------|-------|------|------|
 | Unit | 36 | No | PII detection, pipeline logic, output validation, repository |
-| Integration | 29 | No | HTTP endpoints, SSE streaming, pagination, error responses, health check |
+| Integration | 28 | No | HTTP endpoints, SSE streaming, pagination, error responses, malformed JSON |
 | Pipeline evals | 2 | No | Full round-trip, all 4 outcome types |
 | LLM quality evals | 2 | Skipped | Bullet format, fact preservation (`OPENAI_API_KEY` required) |
 
